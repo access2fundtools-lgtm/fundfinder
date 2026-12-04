@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-11-30T18:16:17.185Z",
+  "ranAt": "2026-12-04T06:38:22.092Z",
   "results": [
     {
       "file": "opportunity-2026-shenzhen-international-fintech-competition-in-china-ful-2026-10-12.html",
@@ -10,6 +10,16 @@
       "definitive": true,
       "reason": "programme page with application signals (13)",
       "finalUrl": "https://ird.oou.cmu.ac.th/2026-shenzhen-international-fintech-competition/"
+    },
+    {
+      "file": "opportunity-390-000-solar-grant-applications-reopen-for-young-nigerians-2026-12-04.html",
+      "slug": "opportunity-390-000-solar-grant-applications-reopen-for-young-nigerians-2026-12-04",
+      "title": "₦390,000 Solar Grant Applications Reopen for Young Nigerians",
+      "href": "https://bit.ly/SPNCompetition",
+      "ok": true,
+      "definitive": true,
+      "reason": "application form (docs.google.com)",
+      "finalUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeyGmMHOGp4oidjvIDPEClt7e5O7tASL8-Pa_ydHq9eLwbhAQ/viewform?usp=send_form"
     },
     {
       "file": "opportunity-50-000-fg-nersi-relief-grant-how-government-selects-benefici-2026-11-16.html",
@@ -96,9 +106,10 @@
       "slug": "opportunity-anzisha-prize-fellowship-2026-07-28",
       "title": "Anzisha Prize Fellowship",
       "href": "https://anzishaprize.org",
-      "ok": false,
-      "definitive": false,
-      "reason": "unreachable (timeout)"
+      "ok": true,
+      "definitive": true,
+      "reason": "programme page with application signals (3)",
+      "finalUrl": "https://anzisha.org/"
     },
     {
       "file": "opportunity-apply-for-aypc-free-digital-skills-training-programme-2026-10-01.html",
@@ -135,10 +146,10 @@
       "slug": "opportunity-apply-for-lsetf-msme-loans-programme-2026-for-lagos-business-2026-07-02",
       "title": "Apply for LSETF MSME Loans Programme 2026 for Lagos Businesses (₦50,000–₦5,000,000)",
       "href": "https://lsetf.ng/content/msme-loan-programme",
-      "ok": false,
-      "definitive": false,
-      "reason": "page has almost no readable content (JS-only or blocked)",
-      "finalUrl": "https://lsetf.ng/cgi-sys/suspendedpage.cgi"
+      "ok": true,
+      "definitive": true,
+      "reason": "programme page with application signals (8)",
+      "finalUrl": "https://lsetf.ng/content/msme-loan-programme"
     },
     {
       "file": "opportunity-apply-for-nitda-national-ai-innovation-challenge-2026-2026-09-24.html",
@@ -155,9 +166,9 @@
       "slug": "opportunity-apply-for-promoat-capital-s-1-million-business-grant-2026-10-29",
       "title": "Apply for ProMoat Capital’s ₦1 Million Business Grant",
       "href": "https://www.promoatcapital.com/drawbridge-grant#apply",
-      "ok": true,
-      "definitive": true,
-      "reason": "programme page with application signals (27)",
+      "ok": false,
+      "definitive": false,
+      "reason": "page says applications are closed",
       "finalUrl": "https://www.promoatcapital.com/drawbridge-grant#apply"
     },
     {
@@ -475,8 +486,7 @@
       "href": "http://www.dsbd.gov.za/business-infrastructure-support-programme",
       "ok": false,
       "definitive": false,
-      "reason": "HTTP 500 (could not confirm)",
-      "finalUrl": "http://www.dsbd.gov.za/business-infrastructure-support-programme"
+      "reason": "unreachable (UNABLE_TO_VERIFY_LEAF_SIGNATURE)"
     },
     {
       "file": "opportunity-call-for-applications-carnegie-challenge-for-civic-leadershi-2026-10-29.html",
@@ -783,9 +793,9 @@
       "slug": "opportunity-call-for-applications-mastercard-internship-programmes-world-2026-07-27",
       "title": "Call For Applications: Mastercard Internship Programmes Worldwide 2027 (Monthly Stipend and Hands-On Training)",
       "href": "https://careers.mastercard.com/us/en/internships",
-      "ok": false,
-      "definitive": false,
-      "reason": "page shows no application/eligibility/deadline signals",
+      "ok": true,
+      "definitive": true,
+      "reason": "programme page with application signals (6)",
       "finalUrl": "https://careers.mastercard.com/us/en/early-careers/internships"
     },
     {
@@ -823,10 +833,10 @@
       "slug": "opportunity-call-for-applications-one-africa-champions-program-for-young-2026-11-30",
       "title": "Call for Applications: ONE Africa Champions Program for Young Leaders",
       "href": "https://act.one.org/survey/champions-application-2027-africa",
-      "ok": true,
-      "definitive": true,
-      "reason": "programme page with application signals (9)",
-      "finalUrl": "https://act.one.org/survey/champions-application-2027-africa"
+      "ok": false,
+      "definitive": false,
+      "reason": "HTTP 403 (could not confirm)",
+      "finalUrl": "https://www.one.org/"
     },
     {
       "file": "opportunity-call-for-applications-one-young-world-leading-scholarship-20-2026-08-12.html",
@@ -925,7 +935,7 @@
       "href": "https://shell.wd3.myworkdayjobs.com/en-GB/shellcareers/",
       "ok": false,
       "definitive": false,
-      "reason": "page has almost no readable content (JS-only or blocked)",
+      "reason": "HTTP 429 (could not confirm)",
       "finalUrl": "https://shell.wd3.myworkdayjobs.com/en-GB/shellcareers/"
     },
     {
@@ -935,7 +945,7 @@
       "href": "https://www.skollcentre.org/skoll-scholarship",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (11)",
+      "reason": "programme page with application signals (10)",
       "finalUrl": "https://www.skollcentre.org/skoll-scholarship"
     },
     {
@@ -957,6 +967,16 @@
       "definitive": true,
       "reason": "programme page with application signals (3)",
       "finalUrl": "https://sustain.lenvor.net/"
+    },
+    {
+      "file": "opportunity-call-for-applications-the-liveability-challenge-global-susta-2026-12-04.html",
+      "slug": "opportunity-call-for-applications-the-liveability-challenge-global-susta-2026-12-04",
+      "title": "Call for Applications: The Liveability Challenge Global Sustainability Competition 2027 (Up To $5.5 Million in Funding)",
+      "href": "https://www.theliveabilitychallenge.org/participate",
+      "ok": true,
+      "definitive": true,
+      "reason": "programme page with application signals (4)",
+      "finalUrl": "https://www.theliveabilitychallenge.org/participate"
     },
     {
       "file": "opportunity-call-for-applications-triseg-export-support-programme-2026-f-2026-11-12.html",
@@ -1411,10 +1431,10 @@
       "slug": "opportunity-msme-loan-programme-2026-06-30",
       "title": "MSME Loan Programme",
       "href": "https://lsetf.ng/content/msme-loan-programme",
-      "ok": false,
-      "definitive": false,
-      "reason": "page has almost no readable content (JS-only or blocked)",
-      "finalUrl": "https://lsetf.ng/cgi-sys/suspendedpage.cgi"
+      "ok": true,
+      "definitive": true,
+      "reason": "programme page with application signals (8)",
+      "finalUrl": "https://lsetf.ng/content/msme-loan-programme"
     },
     {
       "file": "opportunity-niya-cascador-founders-programme-2026-2026-08-19.html",
@@ -1553,7 +1573,7 @@
       "href": "https://www.queensu.ca/innovationcentre/programs/jim-leech-mastercard-foundation-fellowship-entrepreneurship",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (6)",
+      "reason": "programme page with application signals (5)",
       "finalUrl": "https://www.queensu.ca/innovationcentre/programs/jim-leech-mastercard-foundation-fellowship-entrepreneurship"
     },
     {
@@ -1571,9 +1591,10 @@
       "slug": "opportunity-the-anzisha-venture-building-fellowship-2027-for-young-afric-2026-09-29",
       "title": "The Anzisha Venture Building Fellowship 2027 for young African Entrepreneurs (USD $140,000 Prize to grow your Business)",
       "href": "https://anzisha.org/fellowship/",
-      "ok": false,
-      "definitive": false,
-      "reason": "unreachable (timeout)"
+      "ok": true,
+      "definitive": true,
+      "reason": "programme page with application signals (12)",
+      "finalUrl": "https://anzisha.org/fellowship/"
     },
     {
       "file": "opportunity-the-cambridge-africa-climate-collaborative-research-fund-202-2026-11-19.html",
@@ -1602,7 +1623,7 @@
       "href": "https://cega.berkeley.edu/article/cega-fellowship-program-2027-2028-request-for-applications/",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (30)",
+      "reason": "programme page with application signals (40)",
       "finalUrl": "https://cega.berkeley.edu/article/cega-fellowship-program-2027-2028-request-for-applications/"
     },
     {
@@ -1702,7 +1723,7 @@
       "href": "https://jsk.stanford.edu/become-a-fellow",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (12)",
+      "reason": "programme page with application signals (14)",
       "finalUrl": "https://jsk.stanford.edu/become-a-fellow"
     },
     {
@@ -1800,9 +1821,9 @@
       "slug": "opportunity-the-un-dpoa-mid-term-review-journalism-fellowship-2027-for-j-2026-10-29",
       "title": "The UN DPoA Mid-Term Review Journalism Fellowship 2027 for journalists from Least Developed Countries (Fully Funded to Doha, Qatar)",
       "href": "https://www.un.org/ohrlls/content/dpoa-mtr-journalism-fellowship",
-      "ok": true,
-      "definitive": true,
-      "reason": "programme page with application signals (22)",
+      "ok": false,
+      "definitive": false,
+      "reason": "page says applications are closed",
       "finalUrl": "https://www.un.org/ohrlls/content/dpoa-mtr-journalism-fellowship"
     },
     {
@@ -1852,7 +1873,7 @@
       "href": "https://africanstudies.org/jobs/visiting-african-scholars-fellowship-yale-council-on-african-studies/",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (9)",
+      "reason": "programme page with application signals (8)",
       "finalUrl": "https://africanstudies.org/jobs/visiting-african-scholars-fellowship-yale-council-on-african-studies/"
     },
     {
@@ -1862,7 +1883,7 @@
       "href": "https://jackson.yale.edu/international-leadership-center/yale-world-fellows",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (80)",
+      "reason": "programme page with application signals (79)",
       "finalUrl": "https://jackson.yale.edu/international-leadership-center/yale-world-fellows"
     },
     {
@@ -1880,9 +1901,9 @@
       "slug": "opportunity-twas-research-professors-in-least-developed-countries-ldcs-p-2026-10-05",
       "title": "TWAS Research Professors in Least Developed Countries (LDCs) Programme 2026/2027 (Fully Funded)",
       "href": "https://twas.org/opportunity/twas-research-professors-ldcs",
-      "ok": true,
-      "definitive": true,
-      "reason": "programme page with application signals (7)",
+      "ok": false,
+      "definitive": false,
+      "reason": "page says applications are closed",
       "finalUrl": "https://twas.org/opportunity/twas-research-professors-ldcs"
     },
     {
@@ -1942,7 +1963,18 @@
       "href": "https://hackaholics.wemabank.com",
       "ok": false,
       "definitive": false,
-      "reason": "unreachable (timeout)"
+      "reason": "HTTP 403 (could not confirm)",
+      "finalUrl": "https://hackaholics.wemabank.com"
+    },
+    {
+      "file": "opportunity-world-press-institute-fellowship-program-2027-for-journalist-2026-12-04.html",
+      "slug": "opportunity-world-press-institute-fellowship-program-2027-for-journalist-2026-12-04",
+      "title": "World Press Institute Fellowship Program 2027 for Journalists worldwide (Fully Funded to the United States)",
+      "href": "https://worldpressinstitute.org/fellowships/",
+      "ok": true,
+      "definitive": true,
+      "reason": "programme page with application signals (8)",
+      "finalUrl": "https://worldpressinstitute.org/fellowships/"
     },
     {
       "file": "opportunity-y-combinator-2026-07-28.html",

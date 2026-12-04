@@ -1,26 +1,48 @@
 {
-  "generated": "2026-11-30T18:16:19.364Z",
-  "rotationSeed": 20261130,
+  "generated": "2026-12-04T06:38:26.073Z",
+  "rotationSeed": 20261204,
   "newWindowDays": 10,
   "counts": {
-    "total": 186,
-    "new": 14,
-    "closing": 22,
-    "evergreen": 92,
-    "recurring": 51,
-    "archived": 7
+    "total": 189,
+    "new": 13,
+    "closing": 14,
+    "evergreen": 94,
+    "recurring": 59,
+    "archived": 9
   },
   "ticker": [
     {
-      "title": "Call for Applications: ONE Africa Champions Program for Young Leaders",
-      "href": "opportunity-call-for-applications-one-africa-champions-program-for-young-2026-11-30.html",
-      "deadline": "November 30, 2026",
-      "closes": "2026-11-30",
-      "added": "2026-11-30",
+      "title": "Call for Applications: The Liveability Challenge Global Sustainability Competition 2027 (Up To $5.5 Million in Funding)",
+      "href": "opportunity-call-for-applications-the-liveability-challenge-global-susta-2026-12-04.html",
+      "deadline": "February 12, 2027",
+      "closes": "2027-02-12",
+      "added": "2026-12-04",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "₦390,000 Solar Grant Applications Reopen for Young Nigerians",
+      "href": "opportunity-390-000-solar-grant-applications-reopen-for-young-nigerians-2026-12-04.html",
+      "deadline": "Check official page",
+      "closes": null,
+      "added": "2026-12-04",
       "tier": 1,
       "isNew": true,
       "closed": false,
       "recurring": false
+    },
+    {
+      "title": "World Press Institute Fellowship Program 2027 for Journalists worldwide (Fully Funded to the United States)",
+      "href": "opportunity-world-press-institute-fellowship-program-2027-for-journalist-2026-12-04.html",
+      "deadline": "February 15, 2027",
+      "closes": "2027-02-15",
+      "added": "2026-12-04",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": true
     },
     {
       "title": "The Jacobs Foundation CIFAR Research Fellowship 2028/2030 for early- and mid-career researchers (CHF 150’000 in funding)",
@@ -67,28 +89,6 @@
       "recurring": true
     },
     {
-      "title": "Flutterwave Opens ₦1.5 Million AI Startup Challenge for Nigerians – Free Training, Requirements and How to Apply",
-      "href": "opportunity-flutterwave-opens-1-5-million-ai-startup-challenge-for-niger-2026-11-26.html",
-      "deadline": "November 30, 2026",
-      "closes": "2026-11-30",
-      "added": "2026-11-26",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": false
-    },
-    {
-      "title": "The JICA-BCG NINJA Innovation Bridge Program 2027 for growth-stage startups in Kenya and Nigeria (USD 50,000 in funding)",
-      "href": "opportunity-the-jica-bcg-ninja-innovation-bridge-program-2027-for-growth-2026-11-26.html",
-      "deadline": "December 2, 2026",
-      "closes": "2026-12-02",
-      "added": "2026-11-26",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
       "title": "Iso Lomso Fellowships 2027 for Early Career African Researchers (Fully Funded)",
       "href": "opportunity-iso-lomso-fellowships-2027-for-early-career-african-research-2026-11-26.html",
       "deadline": "February 15, 2027",
@@ -116,39 +116,6 @@
       "deadline": "January 15, 2027",
       "closes": "2027-01-15",
       "added": "2026-11-26",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "FG Begins Registration for ₦300,000 Interest-Free FarmerMoni Loans in More States",
-      "href": "opportunity-fg-begins-registration-for-300-000-interest-free-farmermoni--2026-11-23.html",
-      "deadline": "Check official page",
-      "closes": null,
-      "added": "2026-11-23",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": false
-    },
-    {
-      "title": "Fulbright Teaching Excellence and Achievement Program 2027/2028 (Fulbright TEA) for secondary-level teachers (Fully Funded to the United States)",
-      "href": "opportunity-fulbright-teaching-excellence-and-achievement-program-2027-2-2026-11-23.html",
-      "deadline": "Check official page",
-      "closes": null,
-      "added": "2026-11-23",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "The Yale Council on African Studies Visiting African Scholars Fellowship 2027/2028 for African academics.",
-      "href": "opportunity-the-yale-council-on-african-studies-visiting-african-scholar-2026-11-23.html",
-      "deadline": "December 31, 2026",
-      "closes": "2026-12-31",
-      "added": "2026-11-23",
       "tier": 1,
       "isNew": true,
       "closed": false,
@@ -157,6 +124,39 @@
   ],
   "latest": [
     {
+      "title": "Call for Applications: The Liveability Challenge Global Sustainability Competition 2027 (Up To $5.5 Million in Funding)",
+      "href": "opportunity-call-for-applications-the-liveability-challenge-global-susta-2026-12-04.html",
+      "deadline": "February 12, 2027",
+      "closes": "2027-02-12",
+      "added": "2026-12-04",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "₦390,000 Solar Grant Applications Reopen for Young Nigerians",
+      "href": "opportunity-390-000-solar-grant-applications-reopen-for-young-nigerians-2026-12-04.html",
+      "deadline": "Check official page",
+      "closes": null,
+      "added": "2026-12-04",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": false
+    },
+    {
+      "title": "World Press Institute Fellowship Program 2027 for Journalists worldwide (Fully Funded to the United States)",
+      "href": "opportunity-world-press-institute-fellowship-program-2027-for-journalist-2026-12-04.html",
+      "deadline": "February 15, 2027",
+      "closes": "2027-02-15",
+      "added": "2026-12-04",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": true
+    },
+    {
       "title": "Call for Applications: ONE Africa Champions Program for Young Leaders",
       "href": "opportunity-call-for-applications-one-africa-champions-program-for-young-2026-11-30.html",
       "deadline": "November 30, 2026",
@@ -164,7 +164,7 @@
       "added": "2026-11-30",
       "tier": 1,
       "isNew": true,
-      "closed": false,
+      "closed": true,
       "recurring": false
     },
     {
@@ -219,7 +219,7 @@
       "added": "2026-11-26",
       "tier": 1,
       "isNew": true,
-      "closed": false,
+      "closed": true,
       "recurring": false
     },
     {
@@ -230,7 +230,7 @@
       "added": "2026-11-26",
       "tier": 1,
       "isNew": true,
-      "closed": false,
+      "closed": true,
       "recurring": true
     },
     {
@@ -250,39 +250,6 @@
       "deadline": "February 11, 2027",
       "closes": "2027-02-11",
       "added": "2026-11-26",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "The Leadership & Advocacy for Women in Africa (LAWA) Fellowship Program 2027/2028 for study at Georgetown University, USA (Funded)",
-      "href": "opportunity-the-leadership-advocacy-for-women-in-africa-lawa-fellowship--2026-11-26.html",
-      "deadline": "January 15, 2027",
-      "closes": "2027-01-15",
-      "added": "2026-11-26",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "FG Begins Registration for ₦300,000 Interest-Free FarmerMoni Loans in More States",
-      "href": "opportunity-fg-begins-registration-for-300-000-interest-free-farmermoni--2026-11-23.html",
-      "deadline": "Check official page",
-      "closes": null,
-      "added": "2026-11-23",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": false
-    },
-    {
-      "title": "Fulbright Teaching Excellence and Achievement Program 2027/2028 (Fulbright TEA) for secondary-level teachers (Fully Funded to the United States)",
-      "href": "opportunity-fulbright-teaching-excellence-and-achievement-program-2027-2-2026-11-23.html",
-      "deadline": "Check official page",
-      "closes": null,
-      "added": "2026-11-23",
       "tier": 1,
       "isNew": true,
       "closed": false,
@@ -291,6 +258,39 @@
   ],
   "items": [
     {
+      "title": "Call for Applications: The Liveability Challenge Global Sustainability Competition 2027 (Up To $5.5 Million in Funding)",
+      "href": "opportunity-call-for-applications-the-liveability-challenge-global-susta-2026-12-04.html",
+      "deadline": "February 12, 2027",
+      "closes": "2027-02-12",
+      "added": "2026-12-04",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "₦390,000 Solar Grant Applications Reopen for Young Nigerians",
+      "href": "opportunity-390-000-solar-grant-applications-reopen-for-young-nigerians-2026-12-04.html",
+      "deadline": "Check official page",
+      "closes": null,
+      "added": "2026-12-04",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": false
+    },
+    {
+      "title": "World Press Institute Fellowship Program 2027 for Journalists worldwide (Fully Funded to the United States)",
+      "href": "opportunity-world-press-institute-fellowship-program-2027-for-journalist-2026-12-04.html",
+      "deadline": "February 15, 2027",
+      "closes": "2027-02-15",
+      "added": "2026-12-04",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": true
+    },
+    {
       "title": "Call for Applications: ONE Africa Champions Program for Young Leaders",
       "href": "opportunity-call-for-applications-one-africa-champions-program-for-young-2026-11-30.html",
       "deadline": "November 30, 2026",
@@ -298,7 +298,7 @@
       "added": "2026-11-30",
       "tier": 1,
       "isNew": true,
-      "closed": false,
+      "closed": true,
       "recurring": false
     },
     {
@@ -353,7 +353,7 @@
       "added": "2026-11-26",
       "tier": 1,
       "isNew": true,
-      "closed": false,
+      "closed": true,
       "recurring": false
     },
     {
@@ -364,7 +364,7 @@
       "added": "2026-11-26",
       "tier": 1,
       "isNew": true,
-      "closed": false,
+      "closed": true,
       "recurring": true
     },
     {
@@ -397,149 +397,6 @@
       "added": "2026-11-26",
       "tier": 1,
       "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "FG Begins Registration for ₦300,000 Interest-Free FarmerMoni Loans in More States",
-      "href": "opportunity-fg-begins-registration-for-300-000-interest-free-farmermoni--2026-11-23.html",
-      "deadline": "Check official page",
-      "closes": null,
-      "added": "2026-11-23",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": false
-    },
-    {
-      "title": "Fulbright Teaching Excellence and Achievement Program 2027/2028 (Fulbright TEA) for secondary-level teachers (Fully Funded to the United States)",
-      "href": "opportunity-fulbright-teaching-excellence-and-achievement-program-2027-2-2026-11-23.html",
-      "deadline": "Check official page",
-      "closes": null,
-      "added": "2026-11-23",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "The Yale Council on African Studies Visiting African Scholars Fellowship 2027/2028 for African academics.",
-      "href": "opportunity-the-yale-council-on-african-studies-visiting-african-scholar-2026-11-23.html",
-      "deadline": "December 31, 2026",
-      "closes": "2026-12-31",
-      "added": "2026-11-23",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "The Dataphyte Foundation Infra-watch Media Fellowship 2026 for Nigerian journalists.",
-      "href": "opportunity-the-dataphyte-foundation-infra-watch-media-fellowship-2026-f-2026-11-23.html",
-      "deadline": "November 27, 2026",
-      "closes": "2026-11-27",
-      "added": "2026-11-23",
-      "tier": 1,
-      "isNew": true,
-      "closed": true,
-      "recurring": true
-    },
-    {
-      "title": "ADAVEL Fund — Pilot Round for Nigerian Grassroot Founders",
-      "href": "opportunity-adavel-fund-2026-09-07.html",
-      "deadline": "30 November 2026",
-      "closes": "2026-11-30",
-      "added": "2026-09-07",
-      "tier": 2,
-      "isNew": false,
-      "closed": false,
-      "recurring": false
-    },
-    {
-      "title": "Call for Applications: Orange Corners Nigeria Incubation Programme Cohort 16",
-      "href": "opportunity-call-for-applications-orange-corners-nigeria-incubation-prog-2026-10-01.html",
-      "deadline": "November 30, 2026",
-      "closes": "2026-11-30",
-      "added": "2026-10-01",
-      "tier": 2,
-      "isNew": false,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "Orange Corners Nigeria Incubation Programme Cohort 16 for young Entrepreneurs (30,000 Euros in funding)",
-      "href": "opportunity-orange-corners-nigeria-incubation-programme-cohort-16-for-yo-2026-10-01.html",
-      "deadline": "November 30, 2026",
-      "closes": "2026-11-30",
-      "added": "2026-10-01",
-      "tier": 2,
-      "isNew": false,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "UN Global Compact Business & Human Rights Accelerator Program 2026/2027",
-      "href": "opportunity-un-global-compact-business-human-rights-accelerator-program--2026-10-05.html",
-      "deadline": "November 30, 2026",
-      "closes": "2026-11-30",
-      "added": "2026-10-05",
-      "tier": 2,
-      "isNew": false,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "Apply for ProMoat Capital’s ₦1 Million Business Grant",
-      "href": "opportunity-apply-for-promoat-capital-s-1-million-business-grant-2026-10-29.html",
-      "deadline": "November 30, 2026",
-      "closes": "2026-11-30",
-      "added": "2026-10-29",
-      "tier": 2,
-      "isNew": false,
-      "closed": false,
-      "recurring": false
-    },
-    {
-      "title": "The UN DPoA Mid-Term Review Journalism Fellowship 2027 for journalists from Least Developed Countries (Fully Funded to Doha, Qatar)",
-      "href": "opportunity-the-un-dpoa-mid-term-review-journalism-fellowship-2027-for-j-2026-10-29.html",
-      "deadline": "November 30, 2026",
-      "closes": "2026-11-30",
-      "added": "2026-10-29",
-      "tier": 2,
-      "isNew": false,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "Call For Applications: TRISEG Export Support Programme 2026 For Nigerian SMEs",
-      "href": "opportunity-call-for-applications-triseg-export-support-programme-2026-f-2026-11-12.html",
-      "deadline": "November 30, 2026",
-      "closes": "2026-11-30",
-      "added": "2026-11-12",
-      "tier": 2,
-      "isNew": false,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "The 2027 Jim Leech Mastercard Foundation Fellowship on Entrepreneurship for young African students & recent graduates.",
-      "href": "opportunity-the-2027-jim-leech-mastercard-foundation-fellowship-on-entre-2026-09-28.html",
-      "deadline": "December 1, 2026",
-      "closes": "2026-12-01",
-      "added": "2026-09-28",
-      "tier": 2,
-      "isNew": false,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "The John S. Knight Journalism Fellowships 2027/2028 at Stanford University, USA ($135,000 stipend & Fully Funded)",
-      "href": "opportunity-the-john-s-knight-journalism-fellowships-2027-2028-at-stanfo-2026-10-19.html",
-      "deadline": "December 2, 2026",
-      "closes": "2026-12-02",
-      "added": "2026-10-19",
-      "tier": 2,
-      "isNew": false,
       "closed": false,
       "recurring": true
     },
@@ -604,6 +461,17 @@
       "deadline": "December 18, 2026",
       "closes": "2026-12-18",
       "added": "2026-10-19",
+      "tier": 2,
+      "isNew": false,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "The Yale Council on African Studies Visiting African Scholars Fellowship 2027/2028 for African academics.",
+      "href": "opportunity-the-yale-council-on-african-studies-visiting-african-scholar-2026-11-23.html",
+      "deadline": "December 31, 2026",
+      "closes": "2026-12-31",
+      "added": "2026-11-23",
       "tier": 2,
       "isNew": false,
       "closed": false,
@@ -682,6 +550,28 @@
       "closes": "2027-01-31",
       "added": "2026-11-02",
       "tier": 2,
+      "isNew": false,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "FG Begins Registration for ₦300,000 Interest-Free FarmerMoni Loans in More States",
+      "href": "opportunity-fg-begins-registration-for-300-000-interest-free-farmermoni--2026-11-23.html",
+      "deadline": "Check official page",
+      "closes": null,
+      "added": "2026-11-23",
+      "tier": 3,
+      "isNew": false,
+      "closed": false,
+      "recurring": false
+    },
+    {
+      "title": "Fulbright Teaching Excellence and Achievement Program 2027/2028 (Fulbright TEA) for secondary-level teachers (Fully Funded to the United States)",
+      "href": "opportunity-fulbright-teaching-excellence-and-achievement-program-2027-2-2026-11-23.html",
+      "deadline": "Check official page",
+      "closes": null,
+      "added": "2026-11-23",
+      "tier": 3,
       "isNew": false,
       "closed": false,
       "recurring": true
@@ -1609,6 +1499,83 @@
       "isNew": false,
       "closed": false,
       "recurring": true
+    },
+    {
+      "title": "Call for Applications: Wetech PitchHer 2026 Investment Readiness Programme ( Up To ₦8.5 Million Funding)",
+      "href": "opportunity-call-for-applications-wetech-pitchher-2026-investment-readin-2026-07-02.html",
+      "deadline": "See source",
+      "closes": null,
+      "added": "2026-07-02",
+      "tier": 3,
+      "isNew": false,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "Apply for LSETF MSME Loans Programme 2026 for Lagos Businesses (₦50,000–₦5,000,000)",
+      "href": "opportunity-apply-for-lsetf-msme-loans-programme-2026-for-lagos-business-2026-07-02.html",
+      "deadline": "See source",
+      "closes": null,
+      "added": "2026-07-02",
+      "tier": 3,
+      "isNew": false,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "Apply for SSCE Youth Social Media Advocates Programme",
+      "href": "opportunity-apply-for-ssce-youth-social-media-advocates-programme-2026-07-02.html",
+      "deadline": "See source",
+      "closes": null,
+      "added": "2026-07-02",
+      "tier": 3,
+      "isNew": false,
+      "closed": false,
+      "recurring": false
+    },
+    {
+      "title": "Apply for the LSETF UPLIFT Creative Job Hubs Programme 2026",
+      "href": "opportunity-apply-for-the-lsetf-uplift-creative-job-hubs-programme-2026-2026-07-02.html",
+      "deadline": "See source",
+      "closes": null,
+      "added": "2026-07-02",
+      "tier": 3,
+      "isNew": false,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "Apply Now: Katsina Government MBBS Scholarship in Russian Universities",
+      "href": "opportunity-apply-now-katsina-government-mbbs-scholarship-in-russian-uni-2026-07-02.html",
+      "deadline": "See source",
+      "closes": null,
+      "added": "2026-07-02",
+      "tier": 3,
+      "isNew": false,
+      "closed": false,
+      "recurring": false
+    },
+    {
+      "title": "BOI Engineering & Technology Funds",
+      "href": "opportunity-boi-engineering-038-technology-funds-2026-07-01.html",
+      "deadline": "See official site",
+      "closes": null,
+      "added": "2026-07-01",
+      "tier": 3,
+      "isNew": false,
+      "closed": false,
+      "recurring": false
+    },
+    {
+      "title": "Artisanal & Small-scale Miners (ASM) Financing Support Fund",
+      "href": "opportunity-artisanal-038-small-scale-miners-asm-financing-support-fund-2026-07-01.html",
+      "deadline": "See official site",
+      "closes": null,
+      "added": "2026-07-01",
+      "tier": 3,
+      "isNew": false,
+      "closed": false,
+      "recurring": false
     }
   ]
 }
