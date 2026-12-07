@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-04T06:38:22.092Z",
+  "ranAt": "2026-12-07T18:21:04.384Z",
   "results": [
     {
       "file": "opportunity-2026-shenzhen-international-fintech-competition-in-china-ful-2026-10-12.html",
@@ -16,10 +16,10 @@
       "slug": "opportunity-390-000-solar-grant-applications-reopen-for-young-nigerians-2026-12-04",
       "title": "₦390,000 Solar Grant Applications Reopen for Young Nigerians",
       "href": "https://bit.ly/SPNCompetition",
-      "ok": true,
-      "definitive": true,
-      "reason": "application form (docs.google.com)",
-      "finalUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeyGmMHOGp4oidjvIDPEClt7e5O7tASL8-Pa_ydHq9eLwbhAQ/viewform?usp=send_form"
+      "ok": false,
+      "definitive": false,
+      "reason": "page says applications are closed",
+      "finalUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeyGmMHOGp4oidjvIDPEClt7e5O7tASL8-Pa_ydHq9eLwbhAQ/closedform"
     },
     {
       "file": "opportunity-50-000-fg-nersi-relief-grant-how-government-selects-benefici-2026-11-16.html",
@@ -86,9 +86,9 @@
       "slug": "opportunity-africa-startup-congress-asc27-nigeria-2026-09-09",
       "title": "Africa Startup Congress 2027 (ASC27) — Nigeria National Pitch Competition",
       "href": "https://africastartupcongress.org/",
-      "ok": true,
-      "definitive": true,
-      "reason": "programme page with application signals (8)",
+      "ok": false,
+      "definitive": false,
+      "reason": "page has almost no readable content (JS-only or blocked)",
       "finalUrl": "https://africastartupcongress.org/"
     },
     {
@@ -116,10 +116,9 @@
       "slug": "opportunity-apply-for-aypc-free-digital-skills-training-programme-2026-10-01",
       "title": "Apply for AYPC Free Digital Skills Training Programme",
       "href": "http://www.aypcafrica.org",
-      "ok": true,
-      "definitive": true,
-      "reason": "programme page with application signals (3)",
-      "finalUrl": "http://www.aypcafrica.org"
+      "ok": false,
+      "definitive": false,
+      "reason": "unreachable (timeout)"
     },
     {
       "file": "opportunity-apply-for-ban-ki-moon-foundation-your-future-in-green-jobs-m-2026-10-15.html",
@@ -474,9 +473,9 @@
       "slug": "opportunity-call-for-applications-boma-prize-for-africa-to-promote-sme-g-2026-08-12",
       "title": "Call For Applications: Boma Prize for Africa to Promote SME Growth Across the African Continent (Up to USD20,000)",
       "href": "https://bomaprize.org/",
-      "ok": true,
-      "definitive": true,
-      "reason": "programme page with application signals (2)",
+      "ok": false,
+      "definitive": false,
+      "reason": "page has almost no readable content (JS-only or blocked)",
       "finalUrl": "https://bomaprize.org/"
     },
     {
@@ -555,17 +554,17 @@
       "href": "https://commonwealthfoundation.com/grants/annual",
       "ok": false,
       "definitive": false,
-      "reason": "page says applications are closed",
-      "finalUrl": "https://commonwealthfoundation.com/grants/annual/"
+      "reason": "page has almost no readable content (JS-only or blocked)",
+      "finalUrl": "https://commonwealthfoundation.com/grants/annual"
     },
     {
       "file": "opportunity-call-for-applications-digital-entrepreneurship-training-and--2026-08-13.html",
       "slug": "opportunity-call-for-applications-digital-entrepreneurship-training-and--2026-08-13",
       "title": "Call For Applications: Digital Entrepreneurship Training and Business Support Programme for Women and Girls in Northern Nigeria",
       "href": "https://citad.org.ng/agenda-winnig-digital-entrepreneurship-training/",
-      "ok": true,
-      "definitive": true,
-      "reason": "programme page with application signals (3)",
+      "ok": false,
+      "definitive": false,
+      "reason": "page has almost no readable content (JS-only or blocked)",
       "finalUrl": "https://citad.org.ng/agenda-winnig-digital-entrepreneurship-training/"
     },
     {
@@ -599,13 +598,23 @@
       "finalUrl": "https://eywep.cdjscedeao.org/fr/ressources/13"
     },
     {
+      "file": "opportunity-call-for-applications-eu-funded-synapse-youth-facilitators-p-2026-12-07.html",
+      "slug": "opportunity-call-for-applications-eu-funded-synapse-youth-facilitators-p-2026-12-07",
+      "title": "Call For Applications : EU-Funded Synapse Youth Facilitators Program 2027 For Africans (Training And Facilitation Allowance Available)",
+      "href": "https://synapse-africa.eu/facilitators/",
+      "ok": true,
+      "definitive": true,
+      "reason": "programme page with application signals (15)",
+      "finalUrl": "https://synapse-africa.eu/facilitators/"
+    },
+    {
       "file": "opportunity-call-for-applications-face-of-agriculture-2026-programme-for-2026-07-16.html",
       "slug": "opportunity-call-for-applications-face-of-agriculture-2026-programme-for-2026-07-16",
       "title": "Call For Applications: Face of Agriculture 2026 Programme for Young Nigerian Agripreneurs(Up to ₦50 million cash pool)",
       "href": "https://www.faceofagriculture.com",
-      "ok": true,
-      "definitive": true,
-      "reason": "programme page with application signals (1)",
+      "ok": false,
+      "definitive": false,
+      "reason": "page has almost no readable content (JS-only or blocked)",
       "finalUrl": "https://www.faceofagriculture.com"
     },
     {
@@ -863,9 +872,9 @@
       "slug": "opportunity-call-for-applications-pibbss-winter-fellowship-program-2026--2026-07-08",
       "title": "Call For Applications: PIBBSS Winter Fellowship Program 2026–2027 in South Africa ($3,000 Monthly Stipend, Free Accommodation, Flights, and Mentorship)",
       "href": "https://princint.ai/programs/fellowship/",
-      "ok": true,
-      "definitive": true,
-      "reason": "programme page with application signals (18)",
+      "ok": false,
+      "definitive": false,
+      "reason": "page has almost no readable content (JS-only or blocked)",
       "finalUrl": "https://princint.ai/programs/fellowship/"
     },
     {
@@ -893,9 +902,9 @@
       "slug": "opportunity-call-for-applications-rising-stars-challenge-at-14th-hr-boot-2026-11-19",
       "title": "Call for Applications: Rising Stars Challenge at 14th HR Bootcamp Conference (Up to ₦1 Million in Prizes)",
       "href": "https://hrbootcampconference.com",
-      "ok": true,
-      "definitive": true,
-      "reason": "programme page with application signals (8)",
+      "ok": false,
+      "definitive": false,
+      "reason": "page has almost no readable content (JS-only or blocked)",
       "finalUrl": "https://hrbootcampconference.com"
     },
     {
@@ -935,7 +944,7 @@
       "href": "https://shell.wd3.myworkdayjobs.com/en-GB/shellcareers/",
       "ok": false,
       "definitive": false,
-      "reason": "HTTP 429 (could not confirm)",
+      "reason": "page has almost no readable content (JS-only or blocked)",
       "finalUrl": "https://shell.wd3.myworkdayjobs.com/en-GB/shellcareers/"
     },
     {
@@ -963,9 +972,9 @@
       "slug": "opportunity-call-for-applications-sustain-developing-agribusiness-talent-2026-09-14",
       "title": "Call For Applications: SUSTAIN Developing Agribusiness Talent Training Programme 2026 free training + certificate",
       "href": "https://sustain.lenvor.net/",
-      "ok": true,
-      "definitive": true,
-      "reason": "programme page with application signals (3)",
+      "ok": false,
+      "definitive": false,
+      "reason": "HTTP 502 (could not confirm)",
       "finalUrl": "https://sustain.lenvor.net/"
     },
     {
@@ -1145,7 +1154,7 @@
       "href": "https://d-prize.org",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (14)",
+      "reason": "programme page with application signals (5)",
       "finalUrl": "https://d-prize.org"
     },
     {
@@ -1155,7 +1164,7 @@
       "href": "https://dalailamafellows.com/apply/",
       "ok": false,
       "definitive": false,
-      "reason": "page says applications are closed",
+      "reason": "page has almost no readable content (JS-only or blocked)",
       "finalUrl": "https://dalailamafellows.com/apply/"
     },
     {
@@ -1179,6 +1188,16 @@
       "finalUrl": "https://geep.nsipa.gov.ng/"
     },
     {
+      "file": "opportunity-fg-lists-50-000-grant-and-14-other-empowerment-programmes-fo-2026-12-07.html",
+      "slug": "opportunity-fg-lists-50-000-grant-and-14-other-empowerment-programmes-fo-2026-12-07",
+      "title": "FG Lists ₦50,000 Grant and 14 Other Empowerment Programmes for Nigerian Youths and Business Owners",
+      "href": "https://smedan.gov.ng/our-programs/",
+      "ok": true,
+      "definitive": true,
+      "reason": "programme page with application signals (1)",
+      "finalUrl": "https://smedan.gov.ng/our-programs/"
+    },
+    {
       "file": "opportunity-fg-offers-nigerians-100-million-housing-loans-at-9-75-intere-2026-11-19.html",
       "slug": "opportunity-fg-offers-nigerians-100-million-housing-loans-at-9-75-intere-2026-11-19",
       "title": "FG Offers Nigerians ₦100 Million Housing Loans at 9.75% Interest – Eligibility, Requirements and How to Apply",
@@ -1187,6 +1206,16 @@
       "definitive": true,
       "reason": "programme page with application signals (12)",
       "finalUrl": "https://www.mreif.com.ng/"
+    },
+    {
+      "file": "opportunity-fg-reveals-portal-listing-500-000-grant-loans-jobs-and-over--2026-12-07.html",
+      "slug": "opportunity-fg-reveals-portal-listing-500-000-grant-loans-jobs-and-over--2026-12-07",
+      "title": "FG Reveals Portal Listing ₦500,000 Grant, Loans, Jobs and Over 1,000 Empowerment Opportunities for Nigerians",
+      "href": "https://yid.fmyd.gov.ng/",
+      "ok": true,
+      "definitive": true,
+      "reason": "programme page with application signals (4)",
+      "finalUrl": "https://yid.fmyd.gov.ng/"
     },
     {
       "file": "opportunity-fg-student-venture-capital-grant-cohort-2-2026-09-07.html",
@@ -1205,7 +1234,7 @@
       "href": "https://www.fidelitybank.ng/",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (9)",
+      "reason": "programme page with application signals (11)",
       "finalUrl": "https://www.fidelitybank.ng/"
     },
     {
@@ -1335,7 +1364,7 @@
       "ok": true,
       "definitive": true,
       "reason": "application form (iwmf.submittable.com)",
-      "finalUrl": "https://iwmf.submittable.com/submit/038e57c0-167e-4410-ae1d-97ed122664a8/kim-wall-memorial-fund-2027"
+      "finalUrl": "https://iwmf.submittable.com/submit"
     },
     {
       "file": "opportunity-iso-lomso-fellowships-2027-for-early-career-african-research-2026-11-26.html",
@@ -1374,7 +1403,7 @@
       "href": "https://youthandsports.kogistate.gov.ng/grant-application/",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (9)",
+      "reason": "programme page with application signals (11)",
       "finalUrl": "https://youthandsports.kogistate.gov.ng/grant-application/"
     },
     {
@@ -1511,9 +1540,9 @@
       "slug": "opportunity-sasol-mining-fence-line-mainstream-programme-2026-for-young--2026-08-27",
       "title": "Sasol Mining Fence-line (Mainstream) Programme 2026 for young South Africans.",
       "href": "https://www.sasolbursaries.com/welcome/sasol-mining-bursaries/",
-      "ok": true,
-      "definitive": true,
-      "reason": "programme page with application signals (34)",
+      "ok": false,
+      "definitive": false,
+      "reason": "page has almost no readable content (JS-only or blocked)",
       "finalUrl": "https://www.sasolbursaries.com/welcome/sasol-mining-bursaries/"
     },
     {
@@ -1581,9 +1610,9 @@
       "slug": "opportunity-the-allianz-x-social-shifters-movenow-social-innovation-chal-2026-10-19",
       "title": "The Allianz x Social Shifters MoveNow Social Innovation Challenge 2026 for youth-led solutions ($USD90,000 in funding)",
       "href": "https://www.socialshifters.co/allianz-movenow-social-innovation-challenge/",
-      "ok": true,
-      "definitive": true,
-      "reason": "programme page with application signals (7)",
+      "ok": false,
+      "definitive": false,
+      "reason": "page has almost no readable content (JS-only or blocked)",
       "finalUrl": "https://www.socialshifters.co/allianz-movenow-social-innovation-challenge/"
     },
     {
@@ -1621,10 +1650,20 @@
       "slug": "opportunity-the-center-for-effective-global-action-cega-fellowship-progr-2026-11-12",
       "title": "The Center for Effective Global Action (CEGA) Fellowship Program 2027/2028 for African Researchers (monetary stipend and fully funded UC Berkeley Residency)",
       "href": "https://cega.berkeley.edu/article/cega-fellowship-program-2027-2028-request-for-applications/",
+      "ok": false,
+      "definitive": false,
+      "reason": "page has almost no readable content (JS-only or blocked)",
+      "finalUrl": "https://cega.berkeley.edu/article/cega-fellowship-program-2027-2028-request-for-applications/"
+    },
+    {
+      "file": "opportunity-the-coronation-fund-managers-graduate-programmes-2027-for-so-2026-12-07.html",
+      "slug": "opportunity-the-coronation-fund-managers-graduate-programmes-2027-for-so-2026-12-07",
+      "title": "The Coronation Fund Managers Graduate Programmes 2027 for South African graduates.",
+      "href": "https://coronation.erecruit.co/candidateapp/jobs/categories/",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (40)",
-      "finalUrl": "https://cega.berkeley.edu/article/cega-fellowship-program-2027-2028-request-for-applications/"
+      "reason": "programme page with application signals (3)",
+      "finalUrl": "https://coronation.erecruit.co/candidateapp/jobs/categories/"
     },
     {
       "file": "opportunity-the-dataphyte-foundation-infra-watch-media-fellowship-2026-f-2026-11-23.html",
@@ -1635,6 +1674,16 @@
       "definitive": true,
       "reason": "programme page with application signals (11)",
       "finalUrl": "https://dataphyte.org/career/call-for-applications-dataphyte-foundation-infra-watch-media-fellowship"
+    },
+    {
+      "file": "opportunity-the-google-play-x-unity-game-developer-training-program-2027-2026-12-07.html",
+      "slug": "opportunity-the-google-play-x-unity-game-developer-training-program-2027-2026-12-07",
+      "title": "The Google Play x Unity Game Developer Training Program 2027 for African game developers.",
+      "href": "https://gameupacademy.com/google-play-unity-program",
+      "ok": true,
+      "definitive": true,
+      "reason": "programme page with application signals (22)",
+      "finalUrl": "https://gameupacademy.com/google-play-unity-program"
     },
     {
       "file": "opportunity-the-government-of-kenya-presidential-digital-talent-programm-2026-08-24.html",
@@ -1783,7 +1832,7 @@
       "href": "https://www.sasolbursaries.com/welcome/",
       "ok": false,
       "definitive": false,
-      "reason": "page says applications are closed",
+      "reason": "page has almost no readable content (JS-only or blocked)",
       "finalUrl": "https://www.sasolbursaries.com/welcome/"
     },
     {
@@ -1791,9 +1840,9 @@
       "slug": "opportunity-the-she-leads-africa-sla-boosther-program-2026-for-young-nig-2026-08-27",
       "title": "The She Leads Africa (SLA) BoostHer Program 2026 for young Nigerian women entrepreneurs.",
       "href": "https://sheleadsafrica.org/sla-boosther/",
-      "ok": true,
-      "definitive": true,
-      "reason": "programme page with application signals (4)",
+      "ok": false,
+      "definitive": false,
+      "reason": "page has almost no readable content (JS-only or blocked)",
       "finalUrl": "https://sheleadsafrica.org/sla-boosther/"
     },
     {
@@ -1811,9 +1860,9 @@
       "slug": "opportunity-the-taz-panter-foundation-rest-resilience-fellowship-2027-fo-2026-11-19",
       "title": "The taz Panter Foundation Rest & Resilience Fellowship 2027 for journalists worldwide (Fully Funded to Berlin, Germany)",
       "href": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/",
-      "ok": true,
+      "ok": false,
       "definitive": true,
-      "reason": "programme page with application signals (23)",
+      "reason": "HTTP 404 (page gone)",
       "finalUrl": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/"
     },
     {
@@ -1883,7 +1932,7 @@
       "href": "https://jackson.yale.edu/international-leadership-center/yale-world-fellows",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (79)",
+      "reason": "programme page with application signals (74)",
       "finalUrl": "https://jackson.yale.edu/international-leadership-center/yale-world-fellows"
     },
     {
@@ -1963,8 +2012,18 @@
       "href": "https://hackaholics.wemabank.com",
       "ok": false,
       "definitive": false,
-      "reason": "HTTP 403 (could not confirm)",
+      "reason": "HTTP 503 (could not confirm)",
       "finalUrl": "https://hackaholics.wemabank.com"
+    },
+    {
+      "file": "opportunity-wipo-young-experts-program-2027-2028-for-emerging-intellectu-2026-12-07.html",
+      "slug": "opportunity-wipo-young-experts-program-2027-2028-for-emerging-intellectu-2026-12-07",
+      "title": "WIPO Young Experts Program 2027/2028 for emerging Intellectual Property leaders (Funded to Geneva, Switzerland, plus a 5,000 CHF monthly stipend)",
+      "href": "https://www.wipo.int/en/web/working-at-wipo/young-experts-program",
+      "ok": true,
+      "definitive": true,
+      "reason": "programme page with application signals (18)",
+      "finalUrl": "https://www.wipo.int/en/web/working-at-wipo/young-experts-program"
     },
     {
       "file": "opportunity-world-press-institute-fellowship-program-2027-for-journalist-2026-12-04.html",
