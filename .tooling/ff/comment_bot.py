@@ -58,7 +58,16 @@ def match(text, items):
         if s > score: best, score = it, s
     return best, score
 
+def why(e):
+    # Print Facebook's own error reason (never the token)
+    try:
+        b = json.loads(e.read().decode("utf-8", "ignore")).get("error", {})
+        return f"{e} | type={b.get('type')} code={b.get('code')} sub={b.get('error_subcode')} msg={b.get('message')}"
+    except Exception:
+        return str(e)
+
 def main():
+    print("token set:", bool(TOKEN), "length:", len(TOKEN))
     items = ticker()
     posts = []
     for edge in ("published_posts", "video_reels"):
@@ -66,7 +75,7 @@ def main():
             r = graph(f"{PAGE}/{edge}", fields="id,message,description,created_time", limit=25)
             posts += r.get("data", [])
         except Exception as e:
-            print("skip edge", edge, e)
+            print("skip edge", edge, why(e))
     for p in posts:
         text = p.get("message") or p.get("description") or ""
         if not MARK.search(text):
