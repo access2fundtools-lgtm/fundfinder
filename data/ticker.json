@@ -1,16 +1,38 @@
 {
-  "generated": "2026-12-07T18:21:06.535Z",
-  "rotationSeed": 20261207,
+  "generated": "2026-12-10T21:56:22.339Z",
+  "rotationSeed": 20261210,
   "newWindowDays": 10,
   "counts": {
-    "total": 194,
-    "new": 14,
+    "total": 195,
+    "new": 16,
     "closing": 15,
     "evergreen": 94,
-    "recurring": 61,
+    "recurring": 60,
     "archived": 10
   },
   "ticker": [
+    {
+      "title": "Call for Applications: World Press Photo Contest 2027 Opens Free Entries for Professional Photographers Worldwide(Up To €11,000 in Cash Prizes )",
+      "href": "opportunity-call-for-applications-world-press-photo-contest-2027-opens-f-2026-12-10.html",
+      "deadline": "January 13, 2027",
+      "closes": "2027-01-13",
+      "added": "2026-12-10",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "Call for Applications: EMERGE Grant Program for Nigerian Mineral Innovators",
+      "href": "opportunity-call-for-applications-emerge-grant-program-for-nigerian-mine-2026-12-10.html",
+      "deadline": "Check official page",
+      "closes": null,
+      "added": "2026-12-10",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": false
+    },
     {
       "title": "Call For Applications : EU-Funded Synapse Youth Facilitators Program 2027 For Africans (Training And Facilitation Allowance Available)",
       "href": "opportunity-call-for-applications-eu-funded-synapse-youth-facilitators-p-2026-12-07.html",
@@ -157,6 +179,28 @@
   ],
   "latest": [
     {
+      "title": "Call for Applications: World Press Photo Contest 2027 Opens Free Entries for Professional Photographers Worldwide(Up To €11,000 in Cash Prizes )",
+      "href": "opportunity-call-for-applications-world-press-photo-contest-2027-opens-f-2026-12-10.html",
+      "deadline": "January 13, 2027",
+      "closes": "2027-01-13",
+      "added": "2026-12-10",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "Call for Applications: EMERGE Grant Program for Nigerian Mineral Innovators",
+      "href": "opportunity-call-for-applications-emerge-grant-program-for-nigerian-mine-2026-12-10.html",
+      "deadline": "Check official page",
+      "closes": null,
+      "added": "2026-12-10",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": false
+    },
+    {
       "title": "Call For Applications : EU-Funded Synapse Youth Facilitators Program 2027 For Africans (Training And Facilitation Allowance Available)",
       "href": "opportunity-call-for-applications-eu-funded-synapse-youth-facilitators-p-2026-12-07.html",
       "deadline": "Check official page",
@@ -265,31 +309,31 @@
       "isNew": true,
       "closed": true,
       "recurring": false
-    },
-    {
-      "title": "The Jacobs Foundation CIFAR Research Fellowship 2028/2030 for early- and mid-career researchers (CHF 150’000 in funding)",
-      "href": "opportunity-the-jacobs-foundation-cifar-research-fellowship-2028-2030-fo-2026-11-30.html",
-      "deadline": "January 13, 2027",
-      "closes": "2027-01-13",
-      "added": "2026-11-30",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "The Innocent Chukwuma Social Impact Chair and Fellowship (ICSICF) 2027 for young Nigerians.",
-      "href": "opportunity-the-innocent-chukwuma-social-impact-chair-and-fellowship-ics-2026-11-30.html",
-      "deadline": "January 8, 2027",
-      "closes": "2027-01-08",
-      "added": "2026-11-30",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
     }
   ],
   "items": [
+    {
+      "title": "Call for Applications: World Press Photo Contest 2027 Opens Free Entries for Professional Photographers Worldwide(Up To €11,000 in Cash Prizes )",
+      "href": "opportunity-call-for-applications-world-press-photo-contest-2027-opens-f-2026-12-10.html",
+      "deadline": "January 13, 2027",
+      "closes": "2027-01-13",
+      "added": "2026-12-10",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "Call for Applications: EMERGE Grant Program for Nigerian Mineral Innovators",
+      "href": "opportunity-call-for-applications-emerge-grant-program-for-nigerian-mine-2026-12-10.html",
+      "deadline": "Check official page",
+      "closes": null,
+      "added": "2026-12-10",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": false
+    },
     {
       "title": "Call For Applications : EU-Funded Synapse Youth Facilitators Program 2027 For Africans (Training And Facilitation Allowance Available)",
       "href": "opportunity-call-for-applications-eu-funded-synapse-youth-facilitators-p-2026-12-07.html",
@@ -1580,28 +1624,6 @@
     {
       "title": "Apply for SSCE Youth Social Media Advocates Programme",
       "href": "opportunity-apply-for-ssce-youth-social-media-advocates-programme-2026-07-02.html",
-      "deadline": "See source",
-      "closes": null,
-      "added": "2026-07-02",
-      "tier": 3,
-      "isNew": false,
-      "closed": false,
-      "recurring": false
-    },
-    {
-      "title": "Apply for the LSETF UPLIFT Creative Job Hubs Programme 2026",
-      "href": "opportunity-apply-for-the-lsetf-uplift-creative-job-hubs-programme-2026-2026-07-02.html",
-      "deadline": "See source",
-      "closes": null,
-      "added": "2026-07-02",
-      "tier": 3,
-      "isNew": false,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "Apply Now: Katsina Government MBBS Scholarship in Russian Universities",
-      "href": "opportunity-apply-now-katsina-government-mbbs-scholarship-in-russian-uni-2026-07-02.html",
       "deadline": "See source",
       "closes": null,
       "added": "2026-07-02",

@@ -550,5 +550,13 @@
     "reason": "HTTP 404 (page gone)",
     "removedOn": "2026-12-07",
     "supabase": "HTTP 204"
+  },
+  {
+    "slug": "opportunity-the-sasol-technician-development-programme-tdp-2026-for-youn-2026-08-27",
+    "title": "The Sasol Technician Development Programme (TDP) 2026 for young South African graduates.",
+    "href": "https://www.sasolbursaries.com/welcome/",
+    "reason": "HTTP 404 (page gone)",
+    "removedOn": "2026-12-10",
+    "supabase": "HTTP 204"
   }
 ]
