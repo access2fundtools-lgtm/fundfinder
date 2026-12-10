@@ -70,17 +70,21 @@ def main():
     print("token set:", bool(TOKEN), "length:", len(TOKEN))
     items = ticker()
     posts = []
-    for edge in ("published_posts", "video_reels"):
+    for edge, fl in (("published_posts", "id,message,created_time"), ("video_reels", "id,description,created_time")):
         try:
-            r = graph(f"{PAGE}/{edge}", fields="id,message,description,created_time", limit=25)
+            r = graph(f"{PAGE}/{edge}", fields=fl, limit=25)
             posts += r.get("data", [])
+            print("edge", edge, "posts:", len(r.get("data", [])))
         except Exception as e:
             print("skip edge", edge, why(e))
     for p in posts:
         text = p.get("message") or p.get("description") or ""
         if not MARK.search(text):
             continue
-        cs = graph(f"{p['id']}/comments", fields="from", limit=50).get("data", [])
+        try:
+            cs = graph(f"{p['id']}/comments", fields="from", limit=50).get("data", [])
+        except Exception as e:
+            print("skip comments read", p["id"], why(e)); continue
         if any(c.get("from", {}).get("id") == PAGE for c in cs):
             continue
         link = None
@@ -97,7 +101,10 @@ def main():
         msg = f"Apply here (official page): {link}"
         print(("DRY " if DRY else "") + "comment on", p["id"], "->", msg)
         if not DRY:
-            post(f"{p['id']}/comments", message=msg)
+            try:
+                post(f"{p['id']}/comments", message=msg)
+            except Exception as e:
+                print("comment failed", p["id"], why(e))
 
 if __name__ == "__main__":
     main()
