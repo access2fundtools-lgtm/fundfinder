@@ -1,16 +1,38 @@
 {
-  "generated": "2026-12-10T21:56:22.339Z",
-  "rotationSeed": 20261210,
+  "generated": "2026-12-15T00:23:08.001Z",
+  "rotationSeed": 20261215,
   "newWindowDays": 10,
   "counts": {
-    "total": 195,
-    "new": 16,
-    "closing": 15,
-    "evergreen": 94,
-    "recurring": 60,
-    "archived": 10
+    "total": 196,
+    "new": 10,
+    "closing": 18,
+    "evergreen": 95,
+    "recurring": 61,
+    "archived": 12
   },
   "ticker": [
+    {
+      "title": "The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded)",
+      "href": "opportunity-the-acumen-green-rise-africa-resilient-impact-through-sustai-2026-12-15.html",
+      "deadline": "December 22, 2026",
+      "closes": "2026-12-22",
+      "added": "2026-12-15",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "The Elevate Africa Fellowship 2027 (Cohort III) for mid-career professionals.",
+      "href": "opportunity-the-elevate-africa-fellowship-2027-cohort-iii-for-mid-career-2026-12-15.html",
+      "deadline": "January 3, 2027",
+      "closes": "2027-01-03",
+      "added": "2026-12-15",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": true
+    },
     {
       "title": "Call for Applications: World Press Photo Contest 2027 Opens Free Entries for Professional Photographers Worldwide(Up To €11,000 in Cash Prizes )",
       "href": "opportunity-call-for-applications-world-press-photo-contest-2027-opens-f-2026-12-10.html",
@@ -78,99 +100,11 @@
       "recurring": true
     },
     {
-      "title": "The Google Play x Unity Game Developer Training Program 2027 for African game developers.",
-      "href": "opportunity-the-google-play-x-unity-game-developer-training-program-2027-2026-12-07.html",
-      "deadline": "December 13, 2026",
-      "closes": "2026-12-13",
-      "added": "2026-12-07",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
       "title": "The Coronation Fund Managers Graduate Programmes 2027 for South African graduates.",
       "href": "opportunity-the-coronation-fund-managers-graduate-programmes-2027-for-so-2026-12-07.html",
       "deadline": "January 31, 2027",
       "closes": "2027-01-31",
       "added": "2026-12-07",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "Call for Applications: The Liveability Challenge Global Sustainability Competition 2027 (Up To $5.5 Million in Funding)",
-      "href": "opportunity-call-for-applications-the-liveability-challenge-global-susta-2026-12-04.html",
-      "deadline": "February 12, 2027",
-      "closes": "2027-02-12",
-      "added": "2026-12-04",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "₦390,000 Solar Grant Applications Reopen for Young Nigerians",
-      "href": "opportunity-390-000-solar-grant-applications-reopen-for-young-nigerians-2026-12-04.html",
-      "deadline": "Check official page",
-      "closes": null,
-      "added": "2026-12-04",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": false
-    },
-    {
-      "title": "World Press Institute Fellowship Program 2027 for Journalists worldwide (Fully Funded to the United States)",
-      "href": "opportunity-world-press-institute-fellowship-program-2027-for-journalist-2026-12-04.html",
-      "deadline": "February 15, 2027",
-      "closes": "2027-02-15",
-      "added": "2026-12-04",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "The Jacobs Foundation CIFAR Research Fellowship 2028/2030 for early- and mid-career researchers (CHF 150’000 in funding)",
-      "href": "opportunity-the-jacobs-foundation-cifar-research-fellowship-2028-2030-fo-2026-11-30.html",
-      "deadline": "January 13, 2027",
-      "closes": "2027-01-13",
-      "added": "2026-11-30",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "The Innocent Chukwuma Social Impact Chair and Fellowship (ICSICF) 2027 for young Nigerians.",
-      "href": "opportunity-the-innocent-chukwuma-social-impact-chair-and-fellowship-ics-2026-11-30.html",
-      "deadline": "January 8, 2027",
-      "closes": "2027-01-08",
-      "added": "2026-11-30",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "The Mono Fellowship Programme 2027 for early-career Nigerian professionals (Monthly stipend available)",
-      "href": "opportunity-the-mono-fellowship-programme-2027-for-early-career-nigerian-2026-11-30.html",
-      "deadline": "December 30, 2026",
-      "closes": "2026-12-30",
-      "added": "2026-11-30",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "The Cell C Emerging Talent Programme 2027 for young South Africans.",
-      "href": "opportunity-the-cell-c-emerging-talent-programme-2027-for-young-south-af-2026-11-30.html",
-      "deadline": "Check official page",
-      "closes": null,
-      "added": "2026-11-30",
       "tier": 1,
       "isNew": true,
       "closed": false,
@@ -179,6 +113,28 @@
   ],
   "latest": [
     {
+      "title": "The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded)",
+      "href": "opportunity-the-acumen-green-rise-africa-resilient-impact-through-sustai-2026-12-15.html",
+      "deadline": "December 22, 2026",
+      "closes": "2026-12-22",
+      "added": "2026-12-15",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "The Elevate Africa Fellowship 2027 (Cohort III) for mid-career professionals.",
+      "href": "opportunity-the-elevate-africa-fellowship-2027-cohort-iii-for-mid-career-2026-12-15.html",
+      "deadline": "January 3, 2027",
+      "closes": "2027-01-03",
+      "added": "2026-12-15",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": true
+    },
+    {
       "title": "Call for Applications: World Press Photo Contest 2027 Opens Free Entries for Professional Photographers Worldwide(Up To €11,000 in Cash Prizes )",
       "href": "opportunity-call-for-applications-world-press-photo-contest-2027-opens-f-2026-12-10.html",
       "deadline": "January 13, 2027",
@@ -252,7 +208,7 @@
       "added": "2026-12-07",
       "tier": 1,
       "isNew": true,
-      "closed": false,
+      "closed": true,
       "recurring": true
     },
     {
@@ -265,54 +221,32 @@
       "isNew": true,
       "closed": false,
       "recurring": true
-    },
-    {
-      "title": "Call for Applications: The Liveability Challenge Global Sustainability Competition 2027 (Up To $5.5 Million in Funding)",
-      "href": "opportunity-call-for-applications-the-liveability-challenge-global-susta-2026-12-04.html",
-      "deadline": "February 12, 2027",
-      "closes": "2027-02-12",
-      "added": "2026-12-04",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "₦390,000 Solar Grant Applications Reopen for Young Nigerians",
-      "href": "opportunity-390-000-solar-grant-applications-reopen-for-young-nigerians-2026-12-04.html",
-      "deadline": "Check official page",
-      "closes": null,
-      "added": "2026-12-04",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": false
-    },
-    {
-      "title": "World Press Institute Fellowship Program 2027 for Journalists worldwide (Fully Funded to the United States)",
-      "href": "opportunity-world-press-institute-fellowship-program-2027-for-journalist-2026-12-04.html",
-      "deadline": "February 15, 2027",
-      "closes": "2027-02-15",
-      "added": "2026-12-04",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "Call for Applications: ONE Africa Champions Program for Young Leaders",
-      "href": "opportunity-call-for-applications-one-africa-champions-program-for-young-2026-11-30.html",
-      "deadline": "November 30, 2026",
-      "closes": "2026-11-30",
-      "added": "2026-11-30",
-      "tier": 1,
-      "isNew": true,
-      "closed": true,
-      "recurring": false
     }
   ],
   "items": [
     {
+      "title": "The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded)",
+      "href": "opportunity-the-acumen-green-rise-africa-resilient-impact-through-sustai-2026-12-15.html",
+      "deadline": "December 22, 2026",
+      "closes": "2026-12-22",
+      "added": "2026-12-15",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "The Elevate Africa Fellowship 2027 (Cohort III) for mid-career professionals.",
+      "href": "opportunity-the-elevate-africa-fellowship-2027-cohort-iii-for-mid-career-2026-12-15.html",
+      "deadline": "January 3, 2027",
+      "closes": "2027-01-03",
+      "added": "2026-12-15",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": true
+    },
+    {
       "title": "Call for Applications: World Press Photo Contest 2027 Opens Free Entries for Professional Photographers Worldwide(Up To €11,000 in Cash Prizes )",
       "href": "opportunity-call-for-applications-world-press-photo-contest-2027-opens-f-2026-12-10.html",
       "deadline": "January 13, 2027",
@@ -386,7 +320,7 @@
       "added": "2026-12-07",
       "tier": 1,
       "isNew": true,
-      "closed": false,
+      "closed": true,
       "recurring": true
     },
     {
@@ -397,116 +331,6 @@
       "added": "2026-12-07",
       "tier": 1,
       "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "Call for Applications: The Liveability Challenge Global Sustainability Competition 2027 (Up To $5.5 Million in Funding)",
-      "href": "opportunity-call-for-applications-the-liveability-challenge-global-susta-2026-12-04.html",
-      "deadline": "February 12, 2027",
-      "closes": "2027-02-12",
-      "added": "2026-12-04",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "₦390,000 Solar Grant Applications Reopen for Young Nigerians",
-      "href": "opportunity-390-000-solar-grant-applications-reopen-for-young-nigerians-2026-12-04.html",
-      "deadline": "Check official page",
-      "closes": null,
-      "added": "2026-12-04",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": false
-    },
-    {
-      "title": "World Press Institute Fellowship Program 2027 for Journalists worldwide (Fully Funded to the United States)",
-      "href": "opportunity-world-press-institute-fellowship-program-2027-for-journalist-2026-12-04.html",
-      "deadline": "February 15, 2027",
-      "closes": "2027-02-15",
-      "added": "2026-12-04",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "Call for Applications: ONE Africa Champions Program for Young Leaders",
-      "href": "opportunity-call-for-applications-one-africa-champions-program-for-young-2026-11-30.html",
-      "deadline": "November 30, 2026",
-      "closes": "2026-11-30",
-      "added": "2026-11-30",
-      "tier": 1,
-      "isNew": true,
-      "closed": true,
-      "recurring": false
-    },
-    {
-      "title": "The Jacobs Foundation CIFAR Research Fellowship 2028/2030 for early- and mid-career researchers (CHF 150’000 in funding)",
-      "href": "opportunity-the-jacobs-foundation-cifar-research-fellowship-2028-2030-fo-2026-11-30.html",
-      "deadline": "January 13, 2027",
-      "closes": "2027-01-13",
-      "added": "2026-11-30",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "The Innocent Chukwuma Social Impact Chair and Fellowship (ICSICF) 2027 for young Nigerians.",
-      "href": "opportunity-the-innocent-chukwuma-social-impact-chair-and-fellowship-ics-2026-11-30.html",
-      "deadline": "January 8, 2027",
-      "closes": "2027-01-08",
-      "added": "2026-11-30",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "The Mono Fellowship Programme 2027 for early-career Nigerian professionals (Monthly stipend available)",
-      "href": "opportunity-the-mono-fellowship-programme-2027-for-early-career-nigerian-2026-11-30.html",
-      "deadline": "December 30, 2026",
-      "closes": "2026-12-30",
-      "added": "2026-11-30",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "The Cell C Emerging Talent Programme 2027 for young South Africans.",
-      "href": "opportunity-the-cell-c-emerging-talent-programme-2027-for-young-south-af-2026-11-30.html",
-      "deadline": "Check official page",
-      "closes": null,
-      "added": "2026-11-30",
-      "tier": 1,
-      "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "Call for Proposals: The Commonwealth Blue Charter Incubator Round II (£50,000 in funding)",
-      "href": "opportunity-call-for-proposals-the-commonwealth-blue-charter-incubator-r-2026-10-22.html",
-      "deadline": "December 11, 2026",
-      "closes": "2026-12-11",
-      "added": "2026-10-22",
-      "tier": 2,
-      "isNew": false,
-      "closed": false,
-      "recurring": false
-    },
-    {
-      "title": "The NIVEA CONNECT 2026 Gen Z Research Grants program for researchers worldwide (€30,000 grant)",
-      "href": "opportunity-the-nivea-connect-2026-gen-z-research-grants-program-for-res-2026-11-19.html",
-      "deadline": "December 11, 2026",
-      "closes": "2026-12-11",
-      "added": "2026-11-19",
-      "tier": 2,
-      "isNew": false,
       "closed": false,
       "recurring": true
     },
@@ -533,6 +357,17 @@
       "recurring": true
     },
     {
+      "title": "The Mono Fellowship Programme 2027 for early-career Nigerian professionals (Monthly stipend available)",
+      "href": "opportunity-the-mono-fellowship-programme-2027-for-early-career-nigerian-2026-11-30.html",
+      "deadline": "December 30, 2026",
+      "closes": "2026-12-30",
+      "added": "2026-11-30",
+      "tier": 2,
+      "isNew": false,
+      "closed": false,
+      "recurring": true
+    },
+    {
       "title": "The Yale Council on African Studies Visiting African Scholars Fellowship 2027/2028 for African academics.",
       "href": "opportunity-the-yale-council-on-african-studies-visiting-african-scholar-2026-11-23.html",
       "deadline": "December 31, 2026",
@@ -549,6 +384,28 @@
       "deadline": "January 7, 2027",
       "closes": "2027-01-07",
       "added": "2026-11-02",
+      "tier": 2,
+      "isNew": false,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "The Innocent Chukwuma Social Impact Chair and Fellowship (ICSICF) 2027 for young Nigerians.",
+      "href": "opportunity-the-innocent-chukwuma-social-impact-chair-and-fellowship-ics-2026-11-30.html",
+      "deadline": "January 8, 2027",
+      "closes": "2027-01-08",
+      "added": "2026-11-30",
+      "tier": 2,
+      "isNew": false,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "The Jacobs Foundation CIFAR Research Fellowship 2028/2030 for early- and mid-career researchers (CHF 150’000 in funding)",
+      "href": "opportunity-the-jacobs-foundation-cifar-research-fellowship-2028-2030-fo-2026-11-30.html",
+      "deadline": "January 13, 2027",
+      "closes": "2027-01-13",
+      "added": "2026-11-30",
       "tier": 2,
       "isNew": false,
       "closed": false,
@@ -643,12 +500,56 @@
       "recurring": true
     },
     {
+      "title": "Call for Applications: The Liveability Challenge Global Sustainability Competition 2027 (Up To $5.5 Million in Funding)",
+      "href": "opportunity-call-for-applications-the-liveability-challenge-global-susta-2026-12-04.html",
+      "deadline": "February 12, 2027",
+      "closes": "2027-02-12",
+      "added": "2026-12-04",
+      "tier": 2,
+      "isNew": false,
+      "closed": false,
+      "recurring": true
+    },
+    {
       "title": "Iso Lomso Fellowships 2027 for Early Career African Researchers (Fully Funded)",
       "href": "opportunity-iso-lomso-fellowships-2027-for-early-career-african-research-2026-11-26.html",
       "deadline": "February 15, 2027",
       "closes": "2027-02-15",
       "added": "2026-11-26",
       "tier": 2,
+      "isNew": false,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "World Press Institute Fellowship Program 2027 for Journalists worldwide (Fully Funded to the United States)",
+      "href": "opportunity-world-press-institute-fellowship-program-2027-for-journalist-2026-12-04.html",
+      "deadline": "February 15, 2027",
+      "closes": "2027-02-15",
+      "added": "2026-12-04",
+      "tier": 2,
+      "isNew": false,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "₦390,000 Solar Grant Applications Reopen for Young Nigerians",
+      "href": "opportunity-390-000-solar-grant-applications-reopen-for-young-nigerians-2026-12-04.html",
+      "deadline": "Check official page",
+      "closes": null,
+      "added": "2026-12-04",
+      "tier": 3,
+      "isNew": false,
+      "closed": false,
+      "recurring": false
+    },
+    {
+      "title": "The Cell C Emerging Talent Programme 2027 for young South Africans.",
+      "href": "opportunity-the-cell-c-emerging-talent-programme-2027-for-young-south-af-2026-11-30.html",
+      "deadline": "Check official page",
+      "closes": null,
+      "added": "2026-11-30",
+      "tier": 3,
       "isNew": false,
       "closed": false,
       "recurring": true
@@ -1479,17 +1380,6 @@
       "recurring": true
     },
     {
-      "title": "Call For Applications: Digital Jewels Africa Scholarship 2026 for Nigerian Students",
-      "href": "opportunity-call-for-applications-digital-jewels-africa-scholarship-2026-2026-07-13.html",
-      "deadline": "Check official page",
-      "closes": null,
-      "added": "2026-07-13",
-      "tier": 3,
-      "isNew": false,
-      "closed": false,
-      "recurring": true
-    },
-    {
       "title": "Call for Applications: GLFx Chapters Program 2027 (Funding+Partnerships +Global Network for Community-Led Organizations)",
       "href": "opportunity-call-for-applications-glfx-chapters-program-2027-funding-par-2026-07-13.html",
       "deadline": "Check official page",
@@ -1624,6 +1514,28 @@
     {
       "title": "Apply for SSCE Youth Social Media Advocates Programme",
       "href": "opportunity-apply-for-ssce-youth-social-media-advocates-programme-2026-07-02.html",
+      "deadline": "See source",
+      "closes": null,
+      "added": "2026-07-02",
+      "tier": 3,
+      "isNew": false,
+      "closed": false,
+      "recurring": false
+    },
+    {
+      "title": "Apply for the LSETF UPLIFT Creative Job Hubs Programme 2026",
+      "href": "opportunity-apply-for-the-lsetf-uplift-creative-job-hubs-programme-2026-2026-07-02.html",
+      "deadline": "See source",
+      "closes": null,
+      "added": "2026-07-02",
+      "tier": 3,
+      "isNew": false,
+      "closed": false,
+      "recurring": true
+    },
+    {
+      "title": "Apply Now: Katsina Government MBBS Scholarship in Russian Universities",
+      "href": "opportunity-apply-now-katsina-government-mbbs-scholarship-in-russian-uni-2026-07-02.html",
       "deadline": "See source",
       "closes": null,
       "added": "2026-07-02",

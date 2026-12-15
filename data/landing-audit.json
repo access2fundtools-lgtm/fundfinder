@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-10T21:56:16.824Z",
+  "ranAt": "2026-12-15T00:23:05.826Z",
   "results": [
     {
       "file": "opportunity-2026-shenzhen-international-fintech-competition-in-china-ful-2026-10-12.html",
@@ -426,7 +426,7 @@
       "href": "https://www.africajobsfund.com/opportunities/sdrb-somalia-competition#apply",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (12)",
+      "reason": "programme page with application signals (10)",
       "finalUrl": "https://www.africajobsfund.com/opportunities/sdrb-somalia-competition#apply"
     },
     {
@@ -446,7 +446,7 @@
       "href": "https://au.int/en/announcement/call-applications-enterprise-africa-network-ean-fellowship-programme-cohort-2-202627",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (20)",
+      "reason": "programme page with application signals (21)",
       "finalUrl": "https://au.int/en/announcement/call-applications-enterprise-africa-network-ean-fellowship-programme-cohort-2-202627"
     },
     {
@@ -495,7 +495,7 @@
       "href": "https://www.changemakers.com/en/carnegie-challenge-civic-leadership",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (61)",
+      "reason": "programme page with application signals (54)",
       "finalUrl": "https://www.changemakers.com/en/carnegie-challenge-civic-leadership"
     },
     {
@@ -574,8 +574,8 @@
       "title": "Call For Applications: Digital Jewels Africa Scholarship 2026 for Nigerian Students",
       "href": "https://www.digitaljewels.net/djcaresscholarship",
       "ok": false,
-      "definitive": false,
-      "reason": "page shows no application/eligibility/deadline signals",
+      "definitive": true,
+      "reason": "HTTP 404 (page gone)",
       "finalUrl": "https://www.digitaljewels.net/djcaresscholarship"
     },
     {
@@ -805,8 +805,7 @@
       "href": "https://gateway.cchub.africa/",
       "ok": false,
       "definitive": false,
-      "reason": "page has almost no readable content (JS-only or blocked)",
-      "finalUrl": "https://gateway.cchub.africa/"
+      "reason": "unreachable (timeout)"
     },
     {
       "file": "opportunity-call-for-applications-mastercard-internship-programmes-world-2026-07-27.html",
@@ -955,7 +954,7 @@
       "href": "https://shell.wd3.myworkdayjobs.com/en-GB/shellcareers/",
       "ok": false,
       "definitive": false,
-      "reason": "HTTP 429 (could not confirm)",
+      "reason": "page has almost no readable content (JS-only or blocked)",
       "finalUrl": "https://shell.wd3.myworkdayjobs.com/en-GB/shellcareers/"
     },
     {
@@ -1285,7 +1284,7 @@
       "href": "https://fi.co/s/lagos",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (10)",
+      "reason": "programme page with application signals (4)",
       "finalUrl": "https://fi.co/s/lagos"
     },
     {
@@ -1374,7 +1373,7 @@
       "href": "https://www.iaps.ai/fellowship",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (16)",
+      "reason": "programme page with application signals (2)",
       "finalUrl": "https://www.iaps.ai/fellowship"
     },
     {
@@ -1627,6 +1626,16 @@
       "finalUrl": "https://www.queensu.ca/innovationcentre/programs/jim-leech-mastercard-foundation-fellowship-entrepreneurship"
     },
     {
+      "file": "opportunity-the-acumen-green-rise-africa-resilient-impact-through-sustai-2026-12-15.html",
+      "slug": "opportunity-the-acumen-green-rise-africa-resilient-impact-through-sustai-2026-12-15",
+      "title": "The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded)",
+      "href": "https://fellowship.acumenacademy.org/green-rise-west-africa-fellowship",
+      "ok": true,
+      "definitive": true,
+      "reason": "programme page with application signals (80)",
+      "finalUrl": "https://fellowship.acumenacademy.org/green-rise-west-africa-fellowship"
+    },
+    {
       "file": "opportunity-the-allianz-x-social-shifters-movenow-social-innovation-chal-2026-10-19.html",
       "slug": "opportunity-the-allianz-x-social-shifters-movenow-social-innovation-chal-2026-10-19",
       "title": "The Allianz x Social Shifters MoveNow Social Innovation Challenge 2026 for youth-led solutions ($USD90,000 in funding)",
@@ -1695,6 +1704,16 @@
       "definitive": true,
       "reason": "programme page with application signals (11)",
       "finalUrl": "https://dataphyte.org/career/call-for-applications-dataphyte-foundation-infra-watch-media-fellowship"
+    },
+    {
+      "file": "opportunity-the-elevate-africa-fellowship-2027-cohort-iii-for-mid-career-2026-12-15.html",
+      "slug": "opportunity-the-elevate-africa-fellowship-2027-cohort-iii-for-mid-career-2026-12-15",
+      "title": "The Elevate Africa Fellowship 2027 (Cohort III) for mid-career professionals.",
+      "href": "https://www.weelevateafrica.org/apply",
+      "ok": true,
+      "definitive": true,
+      "reason": "programme page with application signals (13)",
+      "finalUrl": "https://www.weelevateafrica.org/apply"
     },
     {
       "file": "opportunity-the-google-play-x-unity-game-developer-training-program-2027-2026-12-07.html",
@@ -1845,16 +1864,6 @@
       "definitive": true,
       "reason": "programme page with application signals (9)",
       "finalUrl": "https://socialconnectioninstitute.org/nivea-connect"
-    },
-    {
-      "file": "opportunity-the-sasol-technician-development-programme-tdp-2026-for-youn-2026-08-27.html",
-      "slug": "opportunity-the-sasol-technician-development-programme-tdp-2026-for-youn-2026-08-27",
-      "title": "The Sasol Technician Development Programme (TDP) 2026 for young South African graduates.",
-      "href": "https://www.sasolbursaries.com/welcome/",
-      "ok": false,
-      "definitive": true,
-      "reason": "HTTP 404 (page gone)",
-      "finalUrl": "https://www.sasolprogrammes.com/welcome/"
     },
     {
       "file": "opportunity-the-she-leads-africa-sla-boosther-program-2026-for-young-nig-2026-08-27.html",
@@ -2053,7 +2062,7 @@
       "href": "https://www.ycombinator.com/apply",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (24)",
+      "reason": "programme page with application signals (25)",
       "finalUrl": "https://www.ycombinator.com/apply"
     }
   ]
