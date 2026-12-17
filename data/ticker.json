@@ -1,16 +1,27 @@
 {
-  "generated": "2026-12-15T00:23:08.001Z",
-  "rotationSeed": 20261215,
+  "generated": "2026-12-17T12:18:16.286Z",
+  "rotationSeed": 20261217,
   "newWindowDays": 10,
   "counts": {
-    "total": 196,
-    "new": 10,
-    "closing": 18,
+    "total": 197,
+    "new": 11,
+    "closing": 17,
     "evergreen": 95,
-    "recurring": 61,
+    "recurring": 62,
     "archived": 12
   },
   "ticker": [
+    {
+      "title": "HappyWoman 1 Million Economic Empowerment Programme: How Nigerian Women Can Apply for Business Loans Before December 19",
+      "href": "opportunity-happywoman-1-million-economic-empowerment-programme-how-nige-2026-12-17.html",
+      "deadline": "Check official page",
+      "closes": null,
+      "added": "2026-12-17",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": false
+    },
     {
       "title": "The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded)",
       "href": "opportunity-the-acumen-green-rise-africa-resilient-impact-through-sustai-2026-12-15.html",
@@ -112,6 +123,17 @@
     }
   ],
   "latest": [
+    {
+      "title": "HappyWoman 1 Million Economic Empowerment Programme: How Nigerian Women Can Apply for Business Loans Before December 19",
+      "href": "opportunity-happywoman-1-million-economic-empowerment-programme-how-nige-2026-12-17.html",
+      "deadline": "Check official page",
+      "closes": null,
+      "added": "2026-12-17",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": false
+    },
     {
       "title": "The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded)",
       "href": "opportunity-the-acumen-green-rise-africa-resilient-impact-through-sustai-2026-12-15.html",
@@ -225,6 +247,17 @@
   ],
   "items": [
     {
+      "title": "HappyWoman 1 Million Economic Empowerment Programme: How Nigerian Women Can Apply for Business Loans Before December 19",
+      "href": "opportunity-happywoman-1-million-economic-empowerment-programme-how-nige-2026-12-17.html",
+      "deadline": "Check official page",
+      "closes": null,
+      "added": "2026-12-17",
+      "tier": 1,
+      "isNew": true,
+      "closed": false,
+      "recurring": false
+    },
+    {
       "title": "The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded)",
       "href": "opportunity-the-acumen-green-rise-africa-resilient-impact-through-sustai-2026-12-15.html",
       "deadline": "December 22, 2026",
@@ -331,17 +364,6 @@
       "added": "2026-12-07",
       "tier": 1,
       "isNew": true,
-      "closed": false,
-      "recurring": true
-    },
-    {
-      "title": "Call for Applications: Learnstar Startup Challenge 2027 Offers ₦1.5 Million to Entrepreneurs",
-      "href": "opportunity-call-for-applications-learnstar-startup-challenge-2027-offer-2026-10-29.html",
-      "deadline": "December 15, 2026",
-      "closes": "2026-12-15",
-      "added": "2026-10-29",
-      "tier": 2,
-      "isNew": false,
       "closed": false,
       "recurring": true
     },

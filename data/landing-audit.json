@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-15T00:23:05.826Z",
+  "ranAt": "2026-12-17T12:18:14.823Z",
   "results": [
     {
       "file": "opportunity-2026-shenzhen-international-fintech-competition-in-china-ful-2026-10-12.html",
@@ -569,16 +569,6 @@
       "finalUrl": "https://citad.org.ng/agenda-winnig-digital-entrepreneurship-training/"
     },
     {
-      "file": "opportunity-call-for-applications-digital-jewels-africa-scholarship-2026-2026-07-13.html",
-      "slug": "opportunity-call-for-applications-digital-jewels-africa-scholarship-2026-2026-07-13",
-      "title": "Call For Applications: Digital Jewels Africa Scholarship 2026 for Nigerian Students",
-      "href": "https://www.digitaljewels.net/djcaresscholarship",
-      "ok": false,
-      "definitive": true,
-      "reason": "HTTP 404 (page gone)",
-      "finalUrl": "https://www.digitaljewels.net/djcaresscholarship"
-    },
-    {
       "file": "opportunity-call-for-applications-ecowas-women-s-fellowship-programme-20-2026-07-14.html",
       "slug": "opportunity-call-for-applications-ecowas-women-s-fellowship-programme-20-2026-07-14",
       "title": "Call for Applications: ECOWAS Women’s Fellowship Programme 2026",
@@ -805,7 +795,8 @@
       "href": "https://gateway.cchub.africa/",
       "ok": false,
       "definitive": false,
-      "reason": "unreachable (timeout)"
+      "reason": "page has almost no readable content (JS-only or blocked)",
+      "finalUrl": "https://gateway.cchub.africa/"
     },
     {
       "file": "opportunity-call-for-applications-mastercard-internship-programmes-world-2026-07-27.html",
@@ -994,7 +985,7 @@
       "href": "https://www.theliveabilitychallenge.org/participate",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (4)",
+      "reason": "programme page with application signals (3)",
       "finalUrl": "https://www.theliveabilitychallenge.org/participate"
     },
     {
@@ -1337,6 +1328,16 @@
       "finalUrl": "https://halcyonaccelerator.org/africa-innovation-in-ag-2027/"
     },
     {
+      "file": "opportunity-happywoman-1-million-economic-empowerment-programme-how-nige-2026-12-17.html",
+      "slug": "opportunity-happywoman-1-million-economic-empowerment-programme-how-nige-2026-12-17",
+      "title": "HappyWoman 1 Million Economic Empowerment Programme: How Nigerian Women Can Apply for Business Loans Before December 19",
+      "href": "https://happywoman.com.ng/",
+      "ok": true,
+      "definitive": true,
+      "reason": "programme page with application signals (19)",
+      "finalUrl": "https://happywoman.com.ng/"
+    },
+    {
       "file": "opportunity-harambeans-africa-jobs-fund-prize-2026-09-09.html",
       "slug": "opportunity-harambeans-africa-jobs-fund-prize-2026-09-09",
       "title": "Harambeans Africa Jobs Fund Prize 2026 ($20,000 grant)",
@@ -1373,7 +1374,7 @@
       "href": "https://www.iaps.ai/fellowship",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (2)",
+      "reason": "programme page with application signals (16)",
       "finalUrl": "https://www.iaps.ai/fellowship"
     },
     {
@@ -1472,7 +1473,7 @@
       "href": "https://solve.mit.edu",
       "ok": true,
       "definitive": true,
-      "reason": "programme page with application signals (5)",
+      "reason": "programme page with application signals (4)",
       "finalUrl": "https://solve.mit.edu"
     },
     {
@@ -1663,7 +1664,7 @@
       "ok": true,
       "definitive": true,
       "reason": "programme page with application signals (16)",
-      "finalUrl": "https://www.cambridge-africa.cam.ac.uk/initiatives/2026-call-for-applications/"
+      "finalUrl": "https://www.cambridge-africa.cam.ac.uk/initiatives/2026-call-for-applications"
     },
     {
       "file": "opportunity-the-cell-c-emerging-talent-programme-2027-for-young-south-af-2026-11-30.html",
